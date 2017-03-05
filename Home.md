@@ -1,3 +1,3 @@
-Tracks
-Effects
+Tracks  
+Effects  
 Triggers
