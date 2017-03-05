@@ -1,0 +1,3 @@
+Tracks
+Effects
+Triggers
