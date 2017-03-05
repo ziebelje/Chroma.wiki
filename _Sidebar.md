@@ -1,5 +1,5 @@
 Tracks  
-  Static  
-  Pulse  
+ > Static  
+ > Pulse  
 Effects  
 Triggers  
